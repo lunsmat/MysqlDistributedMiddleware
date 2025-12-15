@@ -1,0 +1,14 @@
+{
+    "LocalNode": {
+        "Id": 1,
+        "Ip": "192.168.0.101",
+        "Port": 5000,
+        "MySqlConnectionString": "Server=127.0.0.1;Database=dds_tst;Uid=root;Pwd=admin;"
+    },
+    "OtherNodes": [
+        // { "Id": 2, "Ip": "192.168.0.102", "Port": 5000 },
+        // { "Id": 3, "Ip": "192.168.0.103", "Port": 5000 }
+    ],
+    "HeartbeatIntervalMs": 3000,
+    "HeartbeatTimeoutMs": 10000
+}
